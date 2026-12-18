@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: var(--font-playfair), var(--font-amiri), Georgia, serif;
+  --font-sans: var(--font-jakarta), var(--font-cairo), system-ui, -apple-system, sans-serif;
+}
+
+/* Native fast scrolling + zero 300ms mobile tap delay */
+html,
+body {
+  overscroll-behavior-y: auto;
+  -webkit-overflow-scrolling: touch;
+  touch-action: manipulation;
+}
+
+button,
+a,
+[role="button"] {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Dual-axis panning allowed on horizontal carousels so vertical page scroll never locks */
+.slider-pan-both {
+  touch-action: pan-x pan-y;
+}
+
+/* Custom subtle scrollbar for horizontal snap sliders */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Soft ivory-and-mint architectural look for interactive clinic map */
+.clinic-map-compact .leaflet-tile-pane {
+  filter: saturate(0.92) brightness(1.04) contrast(0.93);
+}
+
+.clinic-map-full .leaflet-tile-pane {
+  filter: saturate(0.92) brightness(1.02) contrast(0.96);
+}
+

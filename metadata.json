@@ -1,0 +1,6 @@
+{
+  "name": "SmileAura Dental Clinic",
+  "description": "Advanced aesthetic and modern dental care in a serene clinical setting for a healthier, more confident smile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
